@@ -1,4 +1,3 @@
-```mmd
 flowchart TD
 subgraph Client["Web / Mobile Client"]
 A["Recorder UI<br/>(鼻歌録音/アップロード)"] --> B["On-device Preprocessing<br/>- ノイズ除去<br/>- ラウドネス正規化"]
@@ -30,4 +29,3 @@ end
 
 R --> CDN[(CDN)]
 CDN --> Client
-```
